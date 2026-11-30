@@ -95,6 +95,3 @@ These checks need investigation and a fresh simulation before the design can be 
 - Re-run behavioral simulation and document passing test cases.
 - Add fresh waveform screenshots after the testbench is corrected.
 
-## Author
-
-Vaishnavi Kanteti
