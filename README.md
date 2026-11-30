@@ -70,7 +70,6 @@ UART-Communication-with-FIFO/
 3. Set `uart_fifo` as the design top and `tb_uart_fifo` as the simulation top.
 4. Run **Run Simulation → Run Behavioral Simulation**.
 
-The `.xpr` file is included as the original project descriptor. Because the original project was moved and its generated folders were excluded, Vivado may require source-path relinking when opened on another computer.
 
 ## Existing simulation status
 
