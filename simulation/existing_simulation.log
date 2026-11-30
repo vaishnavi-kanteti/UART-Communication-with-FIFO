@@ -1,0 +1,285 @@
+Time resolution is 1 ps
+[MON] t=0  rx_valid=0  full=0  empty=1  tx_out=1
+
+========== UART FIFO Simulation Start ==========
+
+[TEST 1] Send single byte: A (0x41)
+[TB] Sending 0x41 ('A') @ 590000 ns
+[MON] t=0  rx_valid=0  full=0  empty=1  tx_out=1
+
+========== UART FIFO Simulation Start ==========
+
+[TEST 1] Send single byte: A (0x41)
+[TB] Sending 0x41 ('A') @ 590000 ns
+[MON] t=990150000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=990170000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=990190000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=990210000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=1927650000  rx_valid=0  full=0  empty=1  tx_out=1
+[TEST 1] led_rx_valid=0  led_rx_error=0
+
+[TEST 2] Send HELLO
+[TB] Sending 0x48 ('H') @ 2292242000 ns
+[MON] t=3281810000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=3281830000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=3281850000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=3281870000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0x45 ('E') @ 3333902000 ns
+[MON] t=3386030000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=3490190000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=4010990000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=4115150000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=4219310000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=4323470000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=4323490000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=4323510000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=4323530000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0x4c ('L') @ 4375562000 ns
+[MON] t=4740170000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=4844330000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=5052650000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=5156810000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=5260970000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=5365130000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=5365150000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=5365170000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=5365190000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0x4c ('L') @ 5417222000 ns
+[MON] t=5469350000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=5573510000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=5677670000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=5781830000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=6094310000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=6198470000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=6302630000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=6406790000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=6406810000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=6406830000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=6406850000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0x4f ('O') @ 6458882000 ns
+[MON] t=6719330000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=6927650000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=7135970000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=7240130000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=7344290000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=7448450000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=7448470000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=7448490000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=7448510000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=7760990000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=7969310000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=8177630000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=8281790000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=8385950000  rx_valid=0  full=0  empty=1  tx_out=1
+
+[TEST 3] Fill FIFO (16 bytes)
+[TB] Sending 0xaa ('ª') @ 9063032000 ns
+[MON] t=10052610000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=10052630000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=10052650000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=10052670000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 10104692000 ns
+[MON] t=10156830000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=10573470000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=10781790000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=10885950000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=10990110000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=11094270000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=11094290000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=11094310000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=11094330000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 11146352000 ns
+[MON] t=11302650000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=11406810000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=11510970000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=11615130000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=11719290000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=11823450000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=11927610000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=12135930000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=12135950000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=12135970000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=12135990000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 12188012000 ns
+[MON] t=12344310000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=12448470000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=12552630000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=12656790000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=12760950000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=12865110000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=12969270000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=13177590000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=13177610000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=13177630000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=13177650000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 13229672000 ns
+[MON] t=13385970000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=13490130000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=13594290000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=13698450000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=13802610000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=13906770000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=14010930000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=14219250000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=14219270000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=14219290000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=14219310000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 14271332000 ns
+[MON] t=14427630000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=14531790000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=14635950000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=14740110000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=14844270000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=14948430000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=15052590000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=15260910000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=15260930000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=15260950000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=15260970000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 15312992000 ns
+[MON] t=15469290000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=15573450000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=15677610000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=15781770000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=15885930000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=15990090000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=16094250000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=16302570000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=16302590000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=16302610000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=16302630000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 16354652000 ns
+[MON] t=16510950000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=16615110000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=16719270000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=16823430000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=16927590000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=17031750000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=17135910000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=17344230000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=17344250000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=17344270000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=17344290000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 17396312000 ns
+[MON] t=17552610000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=17656770000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=17760930000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=17865090000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=17969250000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=18073410000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=18177570000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=18385890000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=18385910000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=18385930000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=18385950000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 18437972000 ns
+[MON] t=18594270000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=18698430000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=18802590000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=18906750000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=19010910000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=19115070000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=19219230000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=19427550000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=19427570000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=19427590000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=19427610000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 19479632000 ns
+[MON] t=19635930000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=19740090000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=19844250000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=19948410000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=20052570000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=20156730000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=20260890000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=20469210000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=20469230000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=20469250000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=20469270000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 20521292000 ns
+[MON] t=20677590000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=20781750000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=20885910000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=20990070000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=21094230000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=21198390000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=21302550000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=21510870000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=21510890000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=21510910000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=21510930000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 21562952000 ns
+[MON] t=21719250000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=21823410000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=21927570000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=22031730000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=22135890000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=22240050000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=22344210000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=22552530000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=22552550000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=22552570000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=22552590000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 22604612000 ns
+[MON] t=22760910000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=22865070000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=22969230000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=23073390000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=23177550000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=23281710000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=23385870000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=23594190000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=23594210000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=23594230000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=23594250000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 23646272000 ns
+[MON] t=23802570000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=23906730000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=24010890000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=24115050000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=24219210000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=24323370000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=24427530000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=24635850000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=24635870000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=24635890000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=24635910000  rx_valid=0  full=0  empty=1  tx_out=0
+[TB] Sending 0xaa ('ª') @ 24687932000 ns
+[MON] t=24844230000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=24948390000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=25052550000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=25156710000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=25260870000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=25365030000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=25469190000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=25677510000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=25677530000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=25677550000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=25677570000  rx_valid=0  full=0  empty=1  tx_out=0
+[TEST 3] FIFO full=0 (expected 1)
+[MON] t=25885890000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=25990050000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=26094210000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=26198370000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=26302530000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=26406690000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=26510850000  rx_valid=0  full=0  empty=1  tx_out=1
+[TEST 3] FIFO empty=1 after TX drain
+
+[TEST 4] Framing error injection
+[MON] t=28802490000  rx_valid=1  full=0  empty=1  tx_out=1
+[MON] t=28802510000  rx_valid=0  full=0  empty=0  tx_out=1
+[MON] t=28802530000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=28802550000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=29010870000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=29115030000  rx_valid=0  full=0  empty=1  tx_out=0
+[TEST 4] rx_error=0 (expected 1)
+
+========== Simulation Complete ==========
+
+[MON] t=29219190000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=29323350000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=29427510000  rx_valid=0  full=0  empty=1  tx_out=1
+[MON] t=29531670000  rx_valid=0  full=0  empty=1  tx_out=0
+[MON] t=29635830000  rx_valid=0  full=0  empty=1  tx_out=1
+$finish called at time : 29687900 ns : File "C:/Intel/Logs/project_35/project_35.srcs/sim_1/new/tb_uart_fifo.v" Line 116
